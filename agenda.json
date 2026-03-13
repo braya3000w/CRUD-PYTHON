@@ -1,0 +1,32 @@
+[
+    {
+        "nombre1": "Brayan",
+        "nombre2": "Andres",
+        "apellido1": "Roa",
+        "apellido2": "Martinez",
+        "fecha": "23/12/2006",
+        "id": "123456",
+        "sexo": "Masculino",
+        "telefono": "3213999976"
+    },
+    {
+        "nombre1": "Andres",
+        "nombre2": "Fabian",
+        "apellido1": "Gonzalez",
+        "apellido2": "Gonzalez",
+        "fecha": "31/01/1999",
+        "id": "654321",
+        "sexo": "Masculino",
+        "telefono": "3214569877"
+    },
+    {
+        "nombre1": "Luz",
+        "nombre2": "Mary",
+        "apellido1": "Martinez",
+        "apellido2": "Toro",
+        "fecha": "18/02/1984",
+        "id": "53132332",
+        "sexo": "Femenino",
+        "telefono": "3214464149"
+    }
+]
